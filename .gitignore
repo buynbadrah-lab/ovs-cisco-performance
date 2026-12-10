@@ -1,0 +1,13 @@
+tools/
+results/
+collected/
+raw_data/
+*.exe
+*.dll
+*.zip
+*.pcap
+*.pcapng
+*.log
+.env
+.env.*
+__pycache__/

@@ -1,0 +1,1 @@
+0a7e250ca1220960c6f00186b20eab26b70ae33adec2c6566d05a86f08220d20  START_SwitchResearch_V2_1_1.cmd
